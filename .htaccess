@@ -1,0 +1,5 @@
+Options -Indexes
+
+<FilesMatch "^(config\.php|database\.sql|migrate_public_bookings\.sql|migrate_calendar_rooms\.sql|migrate_admin_notifications\.sql|migrate_booking_group\.sql)$">
+    Require all denied
+</FilesMatch>
